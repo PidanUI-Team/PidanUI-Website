@@ -17,16 +17,16 @@
   },
   "dependencies": {
     "@nuxt/devtools": "^4.3.0",
-    "@nuxt/ui": "^4.13.2",
+    "@nuxt/ui": "^4.13.3",
     "nuxt": "4.7.1",
     "vue": "^3.5.47",
-    "vue-router": "^5.7.1"
+    "vue-router": "^5.7.5"
   },
   "devDependencies": {
     "@fontsource/cascadia-code": "^5.3.1",
-    "@iconify-json/lucide": "^1.2.166",
+    "@iconify-json/lucide": "^1.2.167",
     "@iconify-json/simple-icons": "^1.2.107",
-    "@nuxt/cli": "^4.1.1",
+    "@nuxt/cli": "^4.2.0",
     "@nuxt/content": "^3.17.0",
     "@stylistic/eslint-plugin": "^5.10.0",
     "@tailwindcss/vite": "4.3.5",
@@ -39,7 +39,7 @@
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0",
     "tailwindcss": "4.3.5",
-    "typescript": "^7.0.2",
-    "wrangler": "^4.173.1"
+    "typescript": "^7.1.2",
+    "wrangler": "^4.176.0"
   }
 }
