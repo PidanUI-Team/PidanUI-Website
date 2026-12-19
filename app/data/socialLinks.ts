@@ -88,7 +88,7 @@ export const FRIEND_LINKS: SocialLink[] = [
   },
   {
     name: '快乐的泡泡的个人网站',
-    url: 'https://coldfield.skystarlight.top',
+    url: 'https://kldpp.mysxl.cn',
     icon: 'i-lucide-globe',
   },
 ];
