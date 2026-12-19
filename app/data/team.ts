@@ -42,7 +42,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     name: '大毛',
     role: '维护、制作镜像及PE',
-    avatar: 'https://img.remit.ee/i/oy4aJoEu9QCS'
+    avatar: 'https://img.remit.ee/i/oy4aJoEu9QCS',
   },
   {
     name: '一个玩VM和MC的ZSS',
