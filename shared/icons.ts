@@ -1,4 +1,5 @@
 export const SVG_ICONS: string[] = [
+  'lucide:archive',
   'lucide:arrow-left',
   'lucide:arrow-right',
   'lucide:arrow-up',
